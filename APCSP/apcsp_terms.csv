@@ -1,0 +1,92 @@
+term,definition,big_idea,card
+Iterative development process,"A process of repeatedly testing, getting feedback, and revising a program to improve it.",CRD,iterative_development_process.png
+Incremental development process,"A process of building a program in small pieces, making sure each piece works before adding the next.",CRD,incremental_development_process.png
+Syntax error,"A mistake in code that breaks the rules of the programming language, so the program cannot run.",CRD,syntax_error_APCSP.png
+Logic error,A mistake that lets a program run but makes it produce the wrong result.,CRD,Logic_error_APCSP.png
+Runtime error,"An error that happens while a program is running and stops it, such as dividing by zero.",CRD,
+Overflow error,An error that happens when a number is too large for the number of bits available to store it.,CRD,
+Event,"An action or input, such as a key press or mouse click, that a program can respond to.",CRD,event.png
+Program purpose,The problem a program is meant to solve or the goal it is meant to reach.,CRD,
+Program function,What a program actually does when it runs: how it behaves with its inputs and outputs.,CRD,
+Test case,"A specific input, with its expected output, used to check whether a program works correctly.",CRD,
+Edge case,"An input at the boundary or extreme of what a program accepts, such as 0, an empty list, or a cutoff value.",CRD,
+Pseudocode,A plain-language way to write out the steps of an algorithm without using a real programming language.,CRD,
+Comment,A note in a program that explains the code to people and is ignored by the computer.,CRD,
+Collaboration,"Working with others to develop a program, which brings in different perspectives and skills.",CRD,
+Binary,A number system that uses only the digits 0 and 1.,DAT,binary_APCSP.png
+Bit,"The smallest unit of digital information, a single 0 or 1.",DAT,bit_APCSP.png
+Byte,A unit of digital information made of 8 bits.,DAT,byte_APCSP.png
+Analog data,"Information that changes smoothly and continuously, such as sound, temperature, or position.",DAT,analog_data.png
+Digital data,"Information represented by distinct, separate values, such as the 0s and 1s a computer stores.",DAT,digital_data.png
+Lossless compression,"A way to make a file smaller without losing any of the original data, so it can be fully restored.",DAT,lossless_APCSP.png
+Lossy compression,A way to make a file smaller by permanently removing some data.,DAT,lossy_APCSP.png
+Compression,Reducing the number of bits needed to store or send data.,DAT,
+Metadata,"Data that gives information about other data, such as the date and location of a photo.",DAT,metadata_APCSP.png
+Rounding error,A small inaccuracy that happens because a computer can only store numbers with limited precision.,DAT,
+Hexadecimal,"A number system with 16 digits, 0 to 9 and A to F, often used as a short way to write binary.",DAT,
+Bias,"Data or results that unfairly favor some groups or outcomes, often because of how the data was collected.",DAT,
+Correlation,A relationship between two sets of data in which they change together. It does not prove one causes the other.,DAT,
+Data cleaning,"Fixing or removing incorrect, incomplete, duplicate, or inconsistent data so it can be used.",DAT,
+Algorithm,A step-by-step set of instructions for solving a problem or completing a task.,AAP,algorithm_APCSP.png
+Abstraction,Reducing complexity by focusing on the important ideas and hiding details that are not needed.,AAP,abstraction.png
+Variable,A named place in memory that stores a value that can change while a program runs.,AAP,variable_APCSP.png
+Constant,A value in a program that does not change while the program runs.,AAP,constant.png
+Assignment,"Storing a value in a variable, written with ← in AP pseudocode.",AAP,assignment_APCSP.png
+Expression,"A combination of values, variables, and operators that the computer evaluates to a single value.",AAP,expression.png
+Data type,"The kind of value stored, such as a number, a string, or a Boolean.",AAP,data_type.png
+Integer,A whole number with no fractional or decimal part.,AAP,integer.png
+String,"An ordered sequence of characters, such as a word or sentence.",AAP,string.png
+Boolean,A value that can only be true or false.,AAP,boolean_APCSP.png
+MOD (modulus),"An operator that gives the remainder after division, such as 17 MOD 5 = 2.",AAP,mod_modulus.png
+Sequencing,Running the steps of an algorithm in the order they are written.,AAP,sequence_APCSP.png
+Selection,"A control structure that uses a condition to decide which part of an algorithm runs, such as IF/ELSE.",AAP,selection_APCSP.png
+Iteration,Repeating a portion of code a set number of times or until a condition is met.,AAP,iteration_APCSP.png
+Loop,Code that repeats a set of instructions.,AAP,loop_APCSP.png
+List,"An ordered collection of elements. In AP pseudocode, the first element is at index 1.",AAP,
+Index,A number that tells the position of an element in a list.,AAP,index.png
+Procedure,A named group of instructions that can be called to run whenever it is needed. Also called a function.,AAP,function_tier3_APCSP.png
+Parameter,A variable in a procedure's definition that receives a value when the procedure is called.,AAP,parameter_APCSP.png
+Argument,The actual value passed to a procedure when it is called.,AAP,argument_APCSP.png
+Linear search,"Checking each item in a list one at a time, in order, until the target is found.",AAP,
+Binary search,Searching a SORTED list by checking the middle item and cutting the part left to search in half each time.,AAP,
+Simulation,A program that models a real-world process so it can be studied or tested safely.,AAP,
+Heuristic,An approach that finds a good-enough answer when finding the best answer would take too long.,AAP,
+Undecidable problem,A problem for which no algorithm can always give a correct yes-or-no answer.,AAP,
+API,A set of rules and descriptions that explains how to use the procedures in a library.,AAP,
+Library,A collection of procedures that programmers can use in their own programs.,AAP,
+Hardware,The physical parts of a computer or device that you can touch.,CSN,hardware_APCSP.png
+Software,The programs and applications that tell a computer what to do.,CSN,software_APCSP.png
+Internet,A worldwide network of networks that connects computers and devices.,CSN,internet_APCSP.png
+IP (Internet Protocol),The rules for addressing and sending data to the correct device on a network.,CSN,IP_APCSP.png
+TCP,"A protocol that makes sure data is delivered reliably and in order, resending any lost packets.",CSN,TCP_APCSP.png
+UDP,A protocol that sends data quickly without checking that every packet arrives.,CSN,
+HTTP,The rules browsers and web servers use to request and send web pages.,CSN,http_tier3_APCSP.png
+DNS,A system that translates website names into IP addresses.,CSN,dns_APCSP.png
+Protocol,An agreed-upon set of rules for how data is sent and received.,CSN,
+Packet,A small piece of data sent over a network.,CSN,packet_APCSP.png
+Router,A device that directs data between networks and helps devices connect to the Internet.,CSN,router_APCSP.png
+Routing,Finding a path for data to travel from the sender to the receiver across a network.,CSN,
+Bandwidth,The maximum amount of data that can be sent over a connection in a given amount of time.,CSN,bandwidth_APCSP.png
+Latency,The delay between when data is sent and when it is received.,CSN,latency_APCSP.png
+Redundancy,Having extra components or paths so a system keeps working if one part fails.,CSN,redundancy_APCSP.png
+Fault tolerance,The ability of a system to keep working even when some of its parts fail.,CSN,fault_tolerance_APCSP.png
+Scalability,The ability of a system to grow and handle more users or data without breaking down.,CSN,
+Sequential computing,"Running the steps of a program one at a time, in order.",CSN,
+Parallel computing,Splitting a program into parts that run at the same time.,CSN,
+Distributed computing,Using multiple computers connected by a network to run a program.,CSN,
+Speedup,How many times faster a parallel solution is: sequential time ÷ parallel time.,CSN,
+Digital divide,"Unequal access to devices, reliable Internet, and digital skills.",IOC,digital_divide_APCSP.png
+Creative Commons,A set of public copyright licenses that let creators share their work for others to use under certain rules.,IOC,creative_commons_APCSP.png
+Open source,"Software whose code is freely available for anyone to use, study, and change.",IOC,
+PII,Personally identifiable information: data that can be used to identify a specific person.,IOC,pii_APCSP.png
+Malware,"Software designed to harm systems, steal data, or gain unauthorized access.",IOC,malware_APCSP.png
+Phishing,A scam that tricks people into sharing passwords or other private information.,IOC,phishing_APCSP.png
+Keylogging,Secretly recording a user's keystrokes to steal information such as passwords.,IOC,
+Encryption,Encoding data so that only someone with the right key can read it.,IOC,
+Symmetric encryption,Encryption that uses the same secret key to encrypt and decrypt data.,IOC,symmetric_encryption_APCSP.png
+Public key encryption,Encryption that uses a public key to encrypt and a matching private key to decrypt.,IOC,public_key_APCSP.png
+Certificate authority,A trusted organization that issues digital certificates to confirm a website's identity.,IOC,
+Multifactor authentication,"Logging in with two or more kinds of proof, such as a password and a code sent to your phone.",IOC,
+Cookie,A small file a website stores on your computer to remember information about you.,IOC,
+Crowdsourcing,"Getting ideas, work, or data from a large group of people, usually online.",IOC,
+Citizen science,Scientific research in which members of the public help collect or analyze data.,IOC,

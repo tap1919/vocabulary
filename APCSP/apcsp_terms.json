@@ -1,0 +1,548 @@
+[
+ {
+  "term": "Iterative development process",
+  "definition": "A process of repeatedly testing, getting feedback, and revising a program to improve it.",
+  "big_idea": "CRD",
+  "card": "iterative_development_process.png"
+ },
+ {
+  "term": "Incremental development process",
+  "definition": "A process of building a program in small pieces, making sure each piece works before adding the next.",
+  "big_idea": "CRD",
+  "card": "incremental_development_process.png"
+ },
+ {
+  "term": "Syntax error",
+  "definition": "A mistake in code that breaks the rules of the programming language, so the program cannot run.",
+  "big_idea": "CRD",
+  "card": "syntax_error_APCSP.png"
+ },
+ {
+  "term": "Logic error",
+  "definition": "A mistake that lets a program run but makes it produce the wrong result.",
+  "big_idea": "CRD",
+  "card": "Logic_error_APCSP.png"
+ },
+ {
+  "term": "Runtime error",
+  "definition": "An error that happens while a program is running and stops it, such as dividing by zero.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Overflow error",
+  "definition": "An error that happens when a number is too large for the number of bits available to store it.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Event",
+  "definition": "An action or input, such as a key press or mouse click, that a program can respond to.",
+  "big_idea": "CRD",
+  "card": "event.png"
+ },
+ {
+  "term": "Program purpose",
+  "definition": "The problem a program is meant to solve or the goal it is meant to reach.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Program function",
+  "definition": "What a program actually does when it runs: how it behaves with its inputs and outputs.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Test case",
+  "definition": "A specific input, with its expected output, used to check whether a program works correctly.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Edge case",
+  "definition": "An input at the boundary or extreme of what a program accepts, such as 0, an empty list, or a cutoff value.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Pseudocode",
+  "definition": "A plain-language way to write out the steps of an algorithm without using a real programming language.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Comment",
+  "definition": "A note in a program that explains the code to people and is ignored by the computer.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Collaboration",
+  "definition": "Working with others to develop a program, which brings in different perspectives and skills.",
+  "big_idea": "CRD",
+  "card": ""
+ },
+ {
+  "term": "Binary",
+  "definition": "A number system that uses only the digits 0 and 1.",
+  "big_idea": "DAT",
+  "card": "binary_APCSP.png"
+ },
+ {
+  "term": "Bit",
+  "definition": "The smallest unit of digital information, a single 0 or 1.",
+  "big_idea": "DAT",
+  "card": "bit_APCSP.png"
+ },
+ {
+  "term": "Byte",
+  "definition": "A unit of digital information made of 8 bits.",
+  "big_idea": "DAT",
+  "card": "byte_APCSP.png"
+ },
+ {
+  "term": "Analog data",
+  "definition": "Information that changes smoothly and continuously, such as sound, temperature, or position.",
+  "big_idea": "DAT",
+  "card": "analog_data.png"
+ },
+ {
+  "term": "Digital data",
+  "definition": "Information represented by distinct, separate values, such as the 0s and 1s a computer stores.",
+  "big_idea": "DAT",
+  "card": "digital_data.png"
+ },
+ {
+  "term": "Lossless compression",
+  "definition": "A way to make a file smaller without losing any of the original data, so it can be fully restored.",
+  "big_idea": "DAT",
+  "card": "lossless_APCSP.png"
+ },
+ {
+  "term": "Lossy compression",
+  "definition": "A way to make a file smaller by permanently removing some data.",
+  "big_idea": "DAT",
+  "card": "lossy_APCSP.png"
+ },
+ {
+  "term": "Compression",
+  "definition": "Reducing the number of bits needed to store or send data.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Metadata",
+  "definition": "Data that gives information about other data, such as the date and location of a photo.",
+  "big_idea": "DAT",
+  "card": "metadata_APCSP.png"
+ },
+ {
+  "term": "Rounding error",
+  "definition": "A small inaccuracy that happens because a computer can only store numbers with limited precision.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Hexadecimal",
+  "definition": "A number system with 16 digits, 0 to 9 and A to F, often used as a short way to write binary.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Bias",
+  "definition": "Data or results that unfairly favor some groups or outcomes, often because of how the data was collected.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Correlation",
+  "definition": "A relationship between two sets of data in which they change together. It does not prove one causes the other.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Data cleaning",
+  "definition": "Fixing or removing incorrect, incomplete, duplicate, or inconsistent data so it can be used.",
+  "big_idea": "DAT",
+  "card": ""
+ },
+ {
+  "term": "Algorithm",
+  "definition": "A step-by-step set of instructions for solving a problem or completing a task.",
+  "big_idea": "AAP",
+  "card": "algorithm_APCSP.png"
+ },
+ {
+  "term": "Abstraction",
+  "definition": "Reducing complexity by focusing on the important ideas and hiding details that are not needed.",
+  "big_idea": "AAP",
+  "card": "abstraction.png"
+ },
+ {
+  "term": "Variable",
+  "definition": "A named place in memory that stores a value that can change while a program runs.",
+  "big_idea": "AAP",
+  "card": "variable_APCSP.png"
+ },
+ {
+  "term": "Constant",
+  "definition": "A value in a program that does not change while the program runs.",
+  "big_idea": "AAP",
+  "card": "constant.png"
+ },
+ {
+  "term": "Assignment",
+  "definition": "Storing a value in a variable, written with ← in AP pseudocode.",
+  "big_idea": "AAP",
+  "card": "assignment_APCSP.png"
+ },
+ {
+  "term": "Expression",
+  "definition": "A combination of values, variables, and operators that the computer evaluates to a single value.",
+  "big_idea": "AAP",
+  "card": "expression.png"
+ },
+ {
+  "term": "Data type",
+  "definition": "The kind of value stored, such as a number, a string, or a Boolean.",
+  "big_idea": "AAP",
+  "card": "data_type.png"
+ },
+ {
+  "term": "Integer",
+  "definition": "A whole number with no fractional or decimal part.",
+  "big_idea": "AAP",
+  "card": "integer.png"
+ },
+ {
+  "term": "String",
+  "definition": "An ordered sequence of characters, such as a word or sentence.",
+  "big_idea": "AAP",
+  "card": "string.png"
+ },
+ {
+  "term": "Boolean",
+  "definition": "A value that can only be true or false.",
+  "big_idea": "AAP",
+  "card": "boolean_APCSP.png"
+ },
+ {
+  "term": "MOD (modulus)",
+  "definition": "An operator that gives the remainder after division, such as 17 MOD 5 = 2.",
+  "big_idea": "AAP",
+  "card": "mod_modulus.png"
+ },
+ {
+  "term": "Sequencing",
+  "definition": "Running the steps of an algorithm in the order they are written.",
+  "big_idea": "AAP",
+  "card": "sequence_APCSP.png"
+ },
+ {
+  "term": "Selection",
+  "definition": "A control structure that uses a condition to decide which part of an algorithm runs, such as IF/ELSE.",
+  "big_idea": "AAP",
+  "card": "selection_APCSP.png"
+ },
+ {
+  "term": "Iteration",
+  "definition": "Repeating a portion of code a set number of times or until a condition is met.",
+  "big_idea": "AAP",
+  "card": "iteration_APCSP.png"
+ },
+ {
+  "term": "Loop",
+  "definition": "Code that repeats a set of instructions.",
+  "big_idea": "AAP",
+  "card": "loop_APCSP.png"
+ },
+ {
+  "term": "List",
+  "definition": "An ordered collection of elements. In AP pseudocode, the first element is at index 1.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Index",
+  "definition": "A number that tells the position of an element in a list.",
+  "big_idea": "AAP",
+  "card": "index.png"
+ },
+ {
+  "term": "Procedure",
+  "definition": "A named group of instructions that can be called to run whenever it is needed. Also called a function.",
+  "big_idea": "AAP",
+  "card": "function_tier3_APCSP.png"
+ },
+ {
+  "term": "Parameter",
+  "definition": "A variable in a procedure's definition that receives a value when the procedure is called.",
+  "big_idea": "AAP",
+  "card": "parameter_APCSP.png"
+ },
+ {
+  "term": "Argument",
+  "definition": "The actual value passed to a procedure when it is called.",
+  "big_idea": "AAP",
+  "card": "argument_APCSP.png"
+ },
+ {
+  "term": "Linear search",
+  "definition": "Checking each item in a list one at a time, in order, until the target is found.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Binary search",
+  "definition": "Searching a SORTED list by checking the middle item and cutting the part left to search in half each time.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Simulation",
+  "definition": "A program that models a real-world process so it can be studied or tested safely.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Heuristic",
+  "definition": "An approach that finds a good-enough answer when finding the best answer would take too long.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Undecidable problem",
+  "definition": "A problem for which no algorithm can always give a correct yes-or-no answer.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "API",
+  "definition": "A set of rules and descriptions that explains how to use the procedures in a library.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Library",
+  "definition": "A collection of procedures that programmers can use in their own programs.",
+  "big_idea": "AAP",
+  "card": ""
+ },
+ {
+  "term": "Hardware",
+  "definition": "The physical parts of a computer or device that you can touch.",
+  "big_idea": "CSN",
+  "card": "hardware_APCSP.png"
+ },
+ {
+  "term": "Software",
+  "definition": "The programs and applications that tell a computer what to do.",
+  "big_idea": "CSN",
+  "card": "software_APCSP.png"
+ },
+ {
+  "term": "Internet",
+  "definition": "A worldwide network of networks that connects computers and devices.",
+  "big_idea": "CSN",
+  "card": "internet_APCSP.png"
+ },
+ {
+  "term": "IP (Internet Protocol)",
+  "definition": "The rules for addressing and sending data to the correct device on a network.",
+  "big_idea": "CSN",
+  "card": "IP_APCSP.png"
+ },
+ {
+  "term": "TCP",
+  "definition": "A protocol that makes sure data is delivered reliably and in order, resending any lost packets.",
+  "big_idea": "CSN",
+  "card": "TCP_APCSP.png"
+ },
+ {
+  "term": "UDP",
+  "definition": "A protocol that sends data quickly without checking that every packet arrives.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "HTTP",
+  "definition": "The rules browsers and web servers use to request and send web pages.",
+  "big_idea": "CSN",
+  "card": "http_tier3_APCSP.png"
+ },
+ {
+  "term": "DNS",
+  "definition": "A system that translates website names into IP addresses.",
+  "big_idea": "CSN",
+  "card": "dns_APCSP.png"
+ },
+ {
+  "term": "Protocol",
+  "definition": "An agreed-upon set of rules for how data is sent and received.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Packet",
+  "definition": "A small piece of data sent over a network.",
+  "big_idea": "CSN",
+  "card": "packet_APCSP.png"
+ },
+ {
+  "term": "Router",
+  "definition": "A device that directs data between networks and helps devices connect to the Internet.",
+  "big_idea": "CSN",
+  "card": "router_APCSP.png"
+ },
+ {
+  "term": "Routing",
+  "definition": "Finding a path for data to travel from the sender to the receiver across a network.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Bandwidth",
+  "definition": "The maximum amount of data that can be sent over a connection in a given amount of time.",
+  "big_idea": "CSN",
+  "card": "bandwidth_APCSP.png"
+ },
+ {
+  "term": "Latency",
+  "definition": "The delay between when data is sent and when it is received.",
+  "big_idea": "CSN",
+  "card": "latency_APCSP.png"
+ },
+ {
+  "term": "Redundancy",
+  "definition": "Having extra components or paths so a system keeps working if one part fails.",
+  "big_idea": "CSN",
+  "card": "redundancy_APCSP.png"
+ },
+ {
+  "term": "Fault tolerance",
+  "definition": "The ability of a system to keep working even when some of its parts fail.",
+  "big_idea": "CSN",
+  "card": "fault_tolerance_APCSP.png"
+ },
+ {
+  "term": "Scalability",
+  "definition": "The ability of a system to grow and handle more users or data without breaking down.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Sequential computing",
+  "definition": "Running the steps of a program one at a time, in order.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Parallel computing",
+  "definition": "Splitting a program into parts that run at the same time.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Distributed computing",
+  "definition": "Using multiple computers connected by a network to run a program.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Speedup",
+  "definition": "How many times faster a parallel solution is: sequential time ÷ parallel time.",
+  "big_idea": "CSN",
+  "card": ""
+ },
+ {
+  "term": "Digital divide",
+  "definition": "Unequal access to devices, reliable Internet, and digital skills.",
+  "big_idea": "IOC",
+  "card": "digital_divide_APCSP.png"
+ },
+ {
+  "term": "Creative Commons",
+  "definition": "A set of public copyright licenses that let creators share their work for others to use under certain rules.",
+  "big_idea": "IOC",
+  "card": "creative_commons_APCSP.png"
+ },
+ {
+  "term": "Open source",
+  "definition": "Software whose code is freely available for anyone to use, study, and change.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "PII",
+  "definition": "Personally identifiable information: data that can be used to identify a specific person.",
+  "big_idea": "IOC",
+  "card": "pii_APCSP.png"
+ },
+ {
+  "term": "Malware",
+  "definition": "Software designed to harm systems, steal data, or gain unauthorized access.",
+  "big_idea": "IOC",
+  "card": "malware_APCSP.png"
+ },
+ {
+  "term": "Phishing",
+  "definition": "A scam that tricks people into sharing passwords or other private information.",
+  "big_idea": "IOC",
+  "card": "phishing_APCSP.png"
+ },
+ {
+  "term": "Keylogging",
+  "definition": "Secretly recording a user's keystrokes to steal information such as passwords.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Encryption",
+  "definition": "Encoding data so that only someone with the right key can read it.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Symmetric encryption",
+  "definition": "Encryption that uses the same secret key to encrypt and decrypt data.",
+  "big_idea": "IOC",
+  "card": "symmetric_encryption_APCSP.png"
+ },
+ {
+  "term": "Public key encryption",
+  "definition": "Encryption that uses a public key to encrypt and a matching private key to decrypt.",
+  "big_idea": "IOC",
+  "card": "public_key_APCSP.png"
+ },
+ {
+  "term": "Certificate authority",
+  "definition": "A trusted organization that issues digital certificates to confirm a website's identity.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Multifactor authentication",
+  "definition": "Logging in with two or more kinds of proof, such as a password and a code sent to your phone.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Cookie",
+  "definition": "A small file a website stores on your computer to remember information about you.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Crowdsourcing",
+  "definition": "Getting ideas, work, or data from a large group of people, usually online.",
+  "big_idea": "IOC",
+  "card": ""
+ },
+ {
+  "term": "Citizen science",
+  "definition": "Scientific research in which members of the public help collect or analyze data.",
+  "big_idea": "IOC",
+  "card": ""
+ }
+]
