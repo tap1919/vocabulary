@@ -363,7 +363,7 @@
   "term": "UDP",
   "definition": "A protocol that sends data quickly without checking that every packet arrives.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "udp_APCSP.png"
  },
  {
   "term": "HTTP",
@@ -381,7 +381,7 @@
   "term": "Protocol",
   "definition": "An agreed-upon set of rules for how data is sent and received.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "protocol_APCSP.png"
  },
  {
   "term": "Packet",
@@ -399,7 +399,7 @@
   "term": "Routing",
   "definition": "Finding a path for data to travel from the sender to the receiver across a network.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "routing_APCSP.png"
  },
  {
   "term": "Bandwidth",
@@ -429,31 +429,31 @@
   "term": "Scalability",
   "definition": "The ability of a system to grow and handle more users or data without breaking down.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "scalability_APCSP.png"
  },
  {
   "term": "Sequential computing",
   "definition": "Running the steps of a program one at a time, in order.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "sequential_computing_APCSP.png"
  },
  {
   "term": "Parallel computing",
   "definition": "Splitting a program into parts that run at the same time.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "parallel_computing_APCSP.png"
  },
  {
   "term": "Distributed computing",
   "definition": "Using multiple computers connected by a network to run a program.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "distributed_computing_APCSP.png"
  },
  {
   "term": "Speedup",
   "definition": "How many times faster a parallel solution is: sequential time ÷ parallel time.",
   "big_idea": "CSN",
-  "card": ""
+  "card": "speedup_APCSP.png"
  },
  {
   "term": "Digital divide",
@@ -501,7 +501,7 @@
   "term": "Encryption",
   "definition": "Encoding data so that only someone with the right key can read it.",
   "big_idea": "IOC",
-  "card": ""
+  "card": "encryption_APCSP.png"
  },
  {
   "term": "Symmetric encryption",
@@ -544,5 +544,311 @@
   "definition": "Scientific research in which members of the public help collect or analyze data.",
   "big_idea": "IOC",
   "card": ""
+ },
+ {
+  "term": "Computing Device",
+  "definition": "A physical device capable of running a program.",
+  "big_idea": "CSN",
+  "card": "computing_device_APCSP.png"
+ },
+ {
+  "term": "Computing System",
+  "definition": "A group of computing devices and programs working together for a common purpose.",
+  "big_idea": "CSN",
+  "card": "computing_system_APCSP.png"
+ },
+ {
+  "term": "Computer Network",
+  "definition": "A group of interconnected computing devices that exchange data.",
+  "big_idea": "CSN",
+  "card": "computer_network_APCSP.png"
+ },
+ {
+  "term": "World Wide Web",
+  "definition": "A system of linked webpages and resources accessed using the Internet.",
+  "big_idea": "CSN",
+  "card": "world_wide_web_APCSP.png"
+ },
+ {
+  "term": "IP Address",
+  "definition": "A numerical address identifying an interface on an IP network.",
+  "big_idea": "CSN",
+  "card": "ip_address_APCSP.png"
+ },
+ {
+  "term": "Packet Switching",
+  "definition": "Sending data in packets that can travel along different network routes.",
+  "big_idea": "CSN",
+  "card": "packet_switching_APCSP.png"
+ },
+ {
+  "term": "CPU",
+  "definition": "Central Processing Unit; executes program instructions.",
+  "big_idea": "CSN",
+  "card": "cpu_APCSP.png"
+ },
+ {
+  "term": "GPU",
+  "definition": "Graphics Processing Unit; processes graphics and can perform many calculations in parallel.",
+  "big_idea": "CSN",
+  "card": "gpu_APCSP.png"
+ },
+ {
+  "term": "RAM",
+  "definition": "Volatile working memory that holds active programs and data.",
+  "big_idea": "CSN",
+  "card": "ram_APCSP.png"
+ },
+ {
+  "term": "ROM",
+  "definition": "Nonvolatile memory typically used to store permanent instructions.",
+  "big_idea": "CSN",
+  "card": "rom_APCSP.png"
+ },
+ {
+  "term": "Motherboard",
+  "definition": "The main circuit board that connects computer components.",
+  "big_idea": "CSN",
+  "card": "motherboard_APCSP.png"
+ },
+ {
+  "term": "SSD",
+  "definition": "Solid-State Drive; a storage device with no moving parts that uses electronic memory.",
+  "big_idea": "CSN",
+  "card": "ssd_APCSP.png"
+ },
+ {
+  "term": "HDD",
+  "definition": "Hard Disk Drive; a storage device that records data on spinning magnetic disks.",
+  "big_idea": "CSN",
+  "card": "hdd_APCSP.png"
+ },
+ {
+  "term": "Input Device",
+  "definition": "Hardware used to enter information into a computer.",
+  "big_idea": "CSN",
+  "card": "input_device_APCSP.png"
+ },
+ {
+  "term": "Output Device",
+  "definition": "Hardware used to present information from a computer.",
+  "big_idea": "CSN",
+  "card": "output_device_APCSP.png"
+ },
+ {
+  "term": "Peripheral",
+  "definition": "An additional device connected to a computer to extend its functionality.",
+  "big_idea": "CSN",
+  "card": "peripheral_APCSP.png"
+ },
+ {
+  "term": "Operating System",
+  "definition": "Software that manages hardware, applications, files and system resources.",
+  "big_idea": "CSN",
+  "card": "operating_system_APCSP.png"
+ },
+ {
+  "term": "Application",
+  "definition": "Software designed to perform a specific user task.",
+  "big_idea": "CSN",
+  "card": "application_APCSP.png"
+ },
+ {
+  "term": "Firmware",
+  "definition": "Software embedded in hardware that controls its basic functions.",
+  "big_idea": "CSN",
+  "card": "firmware_APCSP.png"
+ },
+ {
+  "term": "Data",
+  "definition": "Information represented and processed by a computer.",
+  "big_idea": "DAT",
+  "card": "data_APCSP.png"
+ },
+ {
+  "term": "Server",
+  "definition": "A computer or program that provides services to other devices or programs.",
+  "big_idea": "CSN",
+  "card": "server_APCSP.png"
+ },
+ {
+  "term": "Client",
+  "definition": "A device or program that requests services from another computer or program.",
+  "big_idea": "CSN",
+  "card": "client_APCSP.png"
+ },
+ {
+  "term": "LAN",
+  "definition": "Local Area Network; connects devices in a limited geographic area such as a classroom.",
+  "big_idea": "CSN",
+  "card": "lan_APCSP.png"
+ },
+ {
+  "term": "WAN",
+  "definition": "Wide Area Network; connects devices or networks across large geographic areas.",
+  "big_idea": "CSN",
+  "card": "wan_APCSP.png"
+ },
+ {
+  "term": "WLAN",
+  "definition": "Wireless Local Area Network; connects nearby devices without wires.",
+  "big_idea": "CSN",
+  "card": "wlan_APCSP.png"
+ },
+ {
+  "term": "Switch",
+  "definition": "A device that forwards data between devices within a local network.",
+  "big_idea": "CSN",
+  "card": "switch_APCSP.png"
+ },
+ {
+  "term": "Modem",
+  "definition": "A device that converts signals to enable communication over an internet service connection.",
+  "big_idea": "CSN",
+  "card": "modem_APCSP.png"
+ },
+ {
+  "term": "Access Point",
+  "definition": "A device that allows wireless devices to connect to a wired network.",
+  "big_idea": "CSN",
+  "card": "access_point_APCSP.png"
+ },
+ {
+  "term": "Ethernet",
+  "definition": "A family of technologies commonly used for wired local networking.",
+  "big_idea": "CSN",
+  "card": "ethernet_APCSP.png"
+ },
+ {
+  "term": "Wi-Fi",
+  "definition": "A family of technologies used for wireless local networking.",
+  "big_idea": "CSN",
+  "card": "wi_fi_APCSP.png"
+ },
+ {
+  "term": "ISP",
+  "definition": "Internet Service Provider; an organization that provides Internet access.",
+  "big_idea": "CSN",
+  "card": "isp_APCSP.png"
+ },
+ {
+  "term": "Network Topology",
+  "definition": "The physical or logical arrangement of network devices and connections.",
+  "big_idea": "CSN",
+  "card": "network_topology_APCSP.png"
+ },
+ {
+  "term": "MAC Address",
+  "definition": "An identifier used by a network interface for communication on a local network.",
+  "big_idea": "CSN",
+  "card": "mac_address_APCSP.png"
+ },
+ {
+  "term": "Domain Name",
+  "definition": "A human-readable name used to identify an Internet resource.",
+  "big_idea": "CSN",
+  "card": "domain_name_APCSP.png"
+ },
+ {
+  "term": "URL",
+  "definition": "Uniform Resource Locator; identifies the location of a resource and how to access it.",
+  "big_idea": "CSN",
+  "card": "url_APCSP.png"
+ },
+ {
+  "term": "TCP/IP",
+  "definition": "A suite of protocols used for Internet communication.",
+  "big_idea": "CSN",
+  "card": "tcp_ip_APCSP.png"
+ },
+ {
+  "term": "HTTPS",
+  "definition": "The web transfer protocol secured with TLS encryption and authentication.",
+  "big_idea": "CSN",
+  "card": "https_APCSP.png"
+ },
+ {
+  "term": "DHCP",
+  "definition": "Dynamic Host Configuration Protocol; automatically assigns network configuration information.",
+  "big_idea": "CSN",
+  "card": "dhcp_APCSP.png"
+ },
+ {
+  "term": "Throughput",
+  "definition": "The actual amount of data transferred per unit of time.",
+  "big_idea": "CSN",
+  "card": "throughput_APCSP.png"
+ },
+ {
+  "term": "Packet Loss",
+  "definition": "When transmitted packets fail to reach their destination.",
+  "big_idea": "CSN",
+  "card": "packet_loss_APCSP.png"
+ },
+ {
+  "term": "Network Congestion",
+  "definition": "Reduced network performance caused by excessive traffic.",
+  "big_idea": "CSN",
+  "card": "network_congestion_APCSP.png"
+ },
+ {
+  "term": "Cloud Computing",
+  "definition": "Accessing on-demand computing resources over a network.",
+  "big_idea": "CSN",
+  "card": "cloud_computing_APCSP.png"
+ },
+ {
+  "term": "Client-Server Model",
+  "definition": "An architecture in which clients request services from servers.",
+  "big_idea": "CSN",
+  "card": "client_server_model_APCSP.png"
+ },
+ {
+  "term": "Peer-to-Peer Network",
+  "definition": "A network in which devices can share resources directly without relying on a central server.",
+  "big_idea": "CSN",
+  "card": "peer_to_peer_network_APCSP.png"
+ },
+ {
+  "term": "Firewall",
+  "definition": "A system that controls incoming and outgoing network traffic based on rules.",
+  "big_idea": "IOC",
+  "card": "firewall_APCSP.png"
+ },
+ {
+  "term": "Decryption",
+  "definition": "Restoring encrypted data to a readable form.",
+  "big_idea": "IOC",
+  "card": "decryption_APCSP.png"
+ },
+ {
+  "term": "Authentication",
+  "definition": "Verifying a user's or device's identity.",
+  "big_idea": "IOC",
+  "card": "authentication_APCSP.png"
+ },
+ {
+  "term": "Authorization",
+  "definition": "Determining what an authenticated user is permitted to access.",
+  "big_idea": "IOC",
+  "card": "authorization_APCSP.png"
+ },
+ {
+  "term": "VPN",
+  "definition": "Virtual Private Network; creates a protected connection over another network.",
+  "big_idea": "IOC",
+  "card": "vpn_APCSP.png"
+ },
+ {
+  "term": "Digital Certificate",
+  "definition": "An electronic credential that helps establish identity and trust.",
+  "big_idea": "IOC",
+  "card": "digital_certificate_APCSP.png"
+ },
+ {
+  "term": "Cybersecurity",
+  "definition": "Protecting computing systems, networks and data from threats.",
+  "big_idea": "IOC",
+  "card": "cybersecurity_APCSP.png"
  }
 ]
